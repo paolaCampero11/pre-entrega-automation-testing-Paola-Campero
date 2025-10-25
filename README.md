@@ -1,1 +1,2 @@
-# pre-entrega-automation-testing-Paola-Campero
+# Descripción del proyecto de Automatización
+
